@@ -22,8 +22,8 @@
     * category_id : 상품카테고리 인덱스
     * category : 카테고리명
 
-4. 카테고리 단일 정보
+4. 카테고리에 속한 상품 데이터들
 
     http://cbadrama.kr/api/products/category/(카테고리 인덱스)
     * 카테고리에 속한 상품들의 데이터를 전달합니다.
-    * http://cbadrama.kr/api/products/category/1
+    * http://cbadrama.kr/api/products/category/4
